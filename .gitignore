@@ -1,0 +1,14 @@
+# Python virtual environments
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated data files
+car_picker/data/index.json
+car_picker/data/*.skipped.txt
+
+# Large image assets (kept locally only)
+car_picker/**/*.jpg
+car_picker/**/*.jpeg
