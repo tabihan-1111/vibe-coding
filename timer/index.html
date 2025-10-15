@@ -3,13 +3,229 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Live Clock</title>
+    <title>World Pulse Clock</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main class="clock-container">
-      <h1 class="clock-title">Current Time</h1>
-      <p id="clock" class="clock-display"></p>
+    <main class="app">
+      <section class="map-panel" aria-label="World map with selectable cities">
+        <div class="map-card">
+          <header class="map-header">
+            <h1 class="map-title">World Pulse Clock</h1>
+            <p class="map-subtitle">Click a city marker to jump between timezones.</p>
+          </header>
+          <div class="world-map">
+            <svg
+              class="map-illustration"
+              viewBox="0 0 800 400"
+              role="img"
+              aria-labelledby="worldMapTitle"
+            >
+              <title id="worldMapTitle">Simplified world map</title>
+              <g class="continent continent--northern">
+                <path
+                  d="M70 120 L145 70 L220 60 L270 90 L250 150 L200 165 L170 195 L110 190 Z"
+                />
+                <path
+                  d="M230 150 L280 140 L340 165 L310 210 L260 220 Z"
+                />
+              </g>
+              <g class="continent continent--south-america">
+                <path
+                  d="M210 210 L250 230 L230 280 L245 320 L210 360 L175 320 L180 260 Z"
+                />
+              </g>
+              <g class="continent continent--eurasia">
+                <path
+                  d="M350 110 L420 80 L500 85 L560 110 L620 105 L680 140 L690 185 L640 210 L600 200 L520 230 L440 210 L380 200 L340 165 Z"
+                />
+              </g>
+              <g class="continent continent--africa">
+                <path
+                  d="M420 210 L470 220 L505 260 L500 300 L450 330 L410 275 Z"
+                />
+              </g>
+              <g class="continent continent--australia">
+                <path
+                  d="M610 270 L660 260 L700 285 L685 330 L635 320 Z"
+                />
+              </g>
+            </svg>
+
+            <div class="day-night" id="dayNightOverlay"></div>
+
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:72%; --y:36%;"
+              data-city="Seoul"
+              data-timezone="Asia/Seoul"
+              data-locale="ko-KR"
+            >
+              <span>Seoul</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:76%; --y:38%;"
+              data-city="Tokyo"
+              data-timezone="Asia/Tokyo"
+              data-locale="ja-JP"
+            >
+              <span>Tokyo</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:64%; --y:68%;"
+              data-city="Sydney"
+              data-timezone="Australia/Sydney"
+              data-locale="en-AU"
+            >
+              <span>Sydney</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:55%; --y:48%;"
+              data-city="Dubai"
+              data-timezone="Asia/Dubai"
+              data-locale="ar-AE"
+            >
+              <span>Dubai</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:46%; --y:32%;"
+              data-city="Moscow"
+              data-timezone="Europe/Moscow"
+              data-locale="ru-RU"
+            >
+              <span>Moscow</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:38%; --y:28%;"
+              data-city="London"
+              data-timezone="Europe/London"
+              data-locale="en-GB"
+            >
+              <span>London</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:28%; --y:34%;"
+              data-city="New York"
+              data-timezone="America/New_York"
+              data-locale="en-US"
+            >
+              <span>New&nbsp;York</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:20%; --y:30%;"
+              data-city="Chicago"
+              data-timezone="America/Chicago"
+              data-locale="en-US"
+            >
+              <span>Chicago</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:16%; --y:28%;"
+              data-city="Los Angeles"
+              data-timezone="America/Los_Angeles"
+              data-locale="en-US"
+            >
+              <span>Los&nbsp;Angeles</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:26%; --y:52%;"
+              data-city="Bogotá"
+              data-timezone="America/Bogota"
+              data-locale="es-CO"
+            >
+              <span>Bogota</span>
+            </button>
+            <button
+              type="button"
+              class="city-marker"
+              style="--x:32%; --y:60%;"
+              data-city="São Paulo"
+              data-timezone="America/Sao_Paulo"
+              data-locale="pt-BR"
+            >
+              <span>Sao&nbsp;Paulo</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="clock-panel" aria-live="polite">
+        <div class="control-bar">
+          <label class="control">
+            <span class="control-label">Language</span>
+            <select id="localeSelect" class="control-input">
+              <option value="ko-KR">한국어 (Korean)</option>
+              <option value="en-US" selected>English (US)</option>
+              <option value="en-GB">English (UK)</option>
+              <option value="en-AU">English (Australia)</option>
+              <option value="ja-JP">日本語 (Japanese)</option>
+              <option value="zh-CN">中文 (Simplified)</option>
+              <option value="ru-RU">Русский (Russian)</option>
+              <option value="ar-AE">العربية (Arabic UAE)</option>
+              <option value="es-ES">Español (Spain)</option>
+              <option value="es-CO">Español (Colombia)</option>
+              <option value="pt-BR">Português (Brazil)</option>
+              <option value="fr-FR">Français (France)</option>
+              <option value="de-DE">Deutsch (Germany)</option>
+            </select>
+          </label>
+          <button type="button" id="localeAutoBtn" class="control-button" aria-pressed="true">
+            Auto locale sync
+          </button>
+        </div>
+
+        <article class="clock-card">
+          <header class="clock-header">
+            <div class="clock-city">
+              <span id="cityName" class="city-name">Seoul</span>
+              <span id="timezoneName" class="timezone-name">Asia/Seoul</span>
+            </div>
+            <div class="clock-offset">
+              <span id="utcOffset" class="offset-value">GMT+09:00</span>
+            </div>
+          </header>
+
+          <div class="clock-face" id="clockFace">
+            <div class="clock-time" id="clockTime">
+              <span id="timeHours" class="time-hours">12</span>
+              <span class="time-separator">:</span>
+              <span id="timeMinutes" class="time-minutes">00</span>
+              <span class="time-separator">:</span>
+              <span id="timeSeconds" class="time-seconds">00</span>
+              <span id="timeMeridiem" class="time-meridiem">AM</span>
+            </div>
+            <div class="clock-milliseconds" id="clockMilliseconds">000 ms</div>
+          </div>
+
+          <footer class="clock-footer">
+            <div id="dateDisplay" class="clock-date">Wednesday, January 1, 2025</div>
+            <div class="clock-meta">
+              <span id="localeDisplay" class="meta-item">Locale: English (US)</span>
+              <span class="meta-sep">•</span>
+              <span id="phaseDisplay" class="meta-item">Local phase: Day</span>
+            </div>
+          </footer>
+        </article>
+      </section>
     </main>
     <script src="script.js"></script>
   </body>
