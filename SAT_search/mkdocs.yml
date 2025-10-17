@@ -1,0 +1,24 @@
+site_name: SAT Search Portal
+site_description: Lightweight CSAT math portal (Markdown + MkDocs)
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+nav:
+  - Overview: index.md
+  - How to Use: how-to-use.md
+  - Search Guide: search.md
+  - Legal Notice: legal.md
+  - FAQ: faq.md
+repo_url: https://example.com/your-repo
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+plugins:
+  - search
+# Keep sensitive assets out of public builds by limiting docs/ to published Markdown only.
+# Private resources such as data/pdfs/private/ and scripts/ remain outside the docs directory.

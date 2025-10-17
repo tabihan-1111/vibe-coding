@@ -1,0 +1,7 @@
+mkdocs
+mkdocs-material
+gradio
+pandas
+pyyaml
+numpy
+scikit-learn

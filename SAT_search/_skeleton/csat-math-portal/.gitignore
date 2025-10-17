@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+data/pdfs/private/*
+data/index/*
+site/
+*.pkl
+*.db
+.DS_Store

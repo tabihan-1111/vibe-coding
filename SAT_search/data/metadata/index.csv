@@ -1,0 +1,4 @@
+id,year,exam,booklet,subject,question_no,official_pdf_url,official_pdf_pages,sha256
+2023-math-common-01,2023,suneung,common,mathematics_common,1,https://official.example/2023/math.pdf,"[1, 2]",
+2022-math-stats-10,2022,suneung,select_statistics,probability_statistics,10,https://official.example/2022/math.pdf,"[3, 4]",
+2021-math-geo-13,2021,suneung,select_geometry,geometry,13,https://official.example/2021/math.pdf,"[2, 3]",

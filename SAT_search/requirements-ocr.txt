@@ -1,0 +1,5 @@
+pymupdf
+pdfminer.six
+Pillow
+easyocr
+opencv-python-headless

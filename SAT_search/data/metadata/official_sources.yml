@@ -1,0 +1,9 @@
+official_sources:
+  - id: kice
+    name: Korea Institute for Curriculum and Evaluation (KICE)
+    url: https://www.kice.re.kr/
+    notes: Official repository for CSAT examination materials.
+  - id: ebs
+    name: EBS CSAT Archive
+    url: https://www.ebs.co.kr/vestibule
+    notes: Provides authorized preview links; verify usage rights per subject.

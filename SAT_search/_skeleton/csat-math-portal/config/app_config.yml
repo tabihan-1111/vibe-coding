@@ -1,0 +1,9 @@
+site:
+  name: CSAT Math Portal
+  base_url: /
+storage:
+  pdf_private_dir: data/pdfs/private
+  slices_dir: content/slices
+index:
+  engine: tfidf  # or embeddings
+  path: data/index

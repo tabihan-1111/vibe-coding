@@ -1,0 +1,20 @@
+site_name: CSAT Math Portal
+site_description: 수능 수학 안내/검색 포털 (Markdown + MkDocs)
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+nav:
+  - 소개: index.md
+  - 사용법: how-to-use.md
+  - 검색 가이드: search.md
+  - 법적 고지: legal.md
+  - FAQ: faq.md
+repo_url: https://example.com/your-repo
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true

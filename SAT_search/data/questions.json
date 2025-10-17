@@ -1,0 +1,110 @@
+[
+  {
+    "id": "2021-math-geo-13",
+    "year": 2021,
+    "exam": "suneung",
+    "booklet": "선택",
+    "subject": "기하",
+    "question_no": 13,
+    "topics": [
+      "기하"
+    ],
+    "skills": [
+      "그래프 해석",
+      "논증/증명"
+    ],
+    "tags": [
+      "원",
+      "접선"
+    ],
+    "difficulty": 3,
+    "official_pdf_url": "file:///C:/vibe-coding/SAT_search/_skeleton/csat-math-portal/content/slices/2021-suneung-math-geo-q13.md",
+    "official_pdf_pages": [
+      1,
+      2
+    ],
+    "official_pdf_sha256": null,
+    "external_refs": [],
+    "solution_source": "self-authored",
+    "solution_license": "CC-BY-4.0",
+    "created_at": "2025-10-17T01:02:53.329756Z",
+    "updated_at": "2025-10-17T01:02:53.329763Z",
+    "body": "## 개요(요약)\n연쇄법칙/조건부확률/접선 등 **핵심 개념**을 점검하는 유형의 문항입니다. *(원문 문제 텍스트 대신 요약 개념만 제공합니다).*\n\n## 기본 원리\n- 해당 주제의 **핵심 공식/정의**, 적용 조건, 흔한 실수 포인트를 정리합니다.\n- 예: 연쇄법칙: `d/dx f(g(x)) = f'(g(x))·g'(x)`\n\n## 풀이 아이디어(자가 작성)\n- 문제의 구조를 **조건 → 전개 → 결론** 순으로 분해합니다.\n- 계산/그래프/논증 등 **필수 스킬**을 명시합니다.\n\n## 학습 팁\n- 틀린 경우, **개념 노트**에 정의/예시/반례를 추가 기록하세요.\n- 비슷한 유형: 태그/주제 기반으로 하단 **유사 문제**에서 탐색하세요.",
+    "search_text": "2021-math-geo-13 suneung 선택 기하 13 ## 개요(요약)\n연쇄법칙/조건부확률/접선 등 **핵심 개념**을 점검하는 유형의 문항입니다. *(원문 문제 텍스트 대신 요약 개념만 제공합니다).*\n\n## 기본 원리\n- 해당 주제의 **핵심 공식/정의**, 적용 조건, 흔한 실수 포인트를 정리합니다.\n- 예: 연쇄법칙: `d/dx f(g(x)) = f'(g(x))·g'(x)`\n\n## 풀이 아이디어(자가 작성)\n- 문제의 구조를 **조건 → 전개 → 결론** 순으로 분해합니다.\n- 계산/그래프/논증 등 **필수 스킬**을 명시합니다.\n\n## 학습 팁\n- 틀린 경우, **개념 노트**에 정의/예시/반례를 추가 기록하세요.\n- 비슷한 유형: 태그/주제 기반으로 하단 **유사 문제**에서 탐색하세요. 기하 그래프 해석 논증/증명 원 접선",
+    "source_markdown": "_skeleton\\csat-math-portal\\content\\slices\\2021-suneung-math-geo-q13.md",
+    "source_markdown_url": "file:///C:/vibe-coding/SAT_search/_skeleton/csat-math-portal/content/slices/2021-suneung-math-geo-q13.md",
+    "official_pdf_fallback": true
+  },
+  {
+    "id": "2022-math-stats-10",
+    "year": 2022,
+    "exam": "suneung",
+    "booklet": "선택",
+    "subject": "확률과 통계",
+    "question_no": 10,
+    "topics": [
+      "확률"
+    ],
+    "skills": [
+      "식 변형",
+      "논증/증명"
+    ],
+    "tags": [
+      "조건부확률",
+      "베이즈정리"
+    ],
+    "difficulty": 3,
+    "official_pdf_url": "file:///C:/vibe-coding/SAT_search/_skeleton/csat-math-portal/content/slices/2022-suneung-math-stats-q10.md",
+    "official_pdf_pages": [
+      1,
+      2
+    ],
+    "official_pdf_sha256": null,
+    "external_refs": [],
+    "solution_source": "self-authored",
+    "solution_license": "CC-BY-4.0",
+    "created_at": "2025-10-17T01:02:53.329322Z",
+    "updated_at": "2025-10-17T01:02:53.329330Z",
+    "body": "## 개요(요약)\n연쇄법칙/조건부확률/접선 등 **핵심 개념**을 점검하는 유형의 문항입니다. *(원문 문제 텍스트 대신 요약 개념만 제공합니다).*\n\n## 기본 원리\n- 해당 주제의 **핵심 공식/정의**, 적용 조건, 흔한 실수 포인트를 정리합니다.\n- 예: 연쇄법칙: `d/dx f(g(x)) = f'(g(x))·g'(x)`\n\n## 풀이 아이디어(자가 작성)\n- 문제의 구조를 **조건 → 전개 → 결론** 순으로 분해합니다.\n- 계산/그래프/논증 등 **필수 스킬**을 명시합니다.\n\n## 학습 팁\n- 틀린 경우, **개념 노트**에 정의/예시/반례를 추가 기록하세요.\n- 비슷한 유형: 태그/주제 기반으로 하단 **유사 문제**에서 탐색하세요.",
+    "search_text": "2022-math-stats-10 suneung 선택 확률과 통계 10 ## 개요(요약)\n연쇄법칙/조건부확률/접선 등 **핵심 개념**을 점검하는 유형의 문항입니다. *(원문 문제 텍스트 대신 요약 개념만 제공합니다).*\n\n## 기본 원리\n- 해당 주제의 **핵심 공식/정의**, 적용 조건, 흔한 실수 포인트를 정리합니다.\n- 예: 연쇄법칙: `d/dx f(g(x)) = f'(g(x))·g'(x)`\n\n## 풀이 아이디어(자가 작성)\n- 문제의 구조를 **조건 → 전개 → 결론** 순으로 분해합니다.\n- 계산/그래프/논증 등 **필수 스킬**을 명시합니다.\n\n## 학습 팁\n- 틀린 경우, **개념 노트**에 정의/예시/반례를 추가 기록하세요.\n- 비슷한 유형: 태그/주제 기반으로 하단 **유사 문제**에서 탐색하세요. 확률 식 변형 논증/증명 조건부확률 베이즈정리",
+    "source_markdown": "_skeleton\\csat-math-portal\\content\\slices\\2022-suneung-math-stats-q10.md",
+    "source_markdown_url": "file:///C:/vibe-coding/SAT_search/_skeleton/csat-math-portal/content/slices/2022-suneung-math-stats-q10.md",
+    "official_pdf_fallback": true
+  },
+  {
+    "id": "2023-math-common-01",
+    "year": 2023,
+    "exam": "suneung",
+    "booklet": "공통",
+    "subject": "수학(공통)",
+    "question_no": 1,
+    "topics": [
+      "미분"
+    ],
+    "skills": [
+      "계산능력",
+      "그래프 해석"
+    ],
+    "tags": [
+      "연쇄법칙",
+      "도함수"
+    ],
+    "difficulty": 3,
+    "official_pdf_url": "file:///C:/vibe-coding/SAT_search/_skeleton/csat-math-portal/content/slices/2023-suneung-math-common-q01.md",
+    "official_pdf_pages": [
+      1,
+      2
+    ],
+    "official_pdf_sha256": null,
+    "external_refs": [],
+    "solution_source": "self-authored",
+    "solution_license": "CC-BY-4.0",
+    "created_at": "2025-10-17T01:02:53.328840Z",
+    "updated_at": "2025-10-17T01:02:53.328852Z",
+    "body": "## 개요(요약)\n연쇄법칙/조건부확률/접선 등 **핵심 개념**을 점검하는 유형의 문항입니다. *(원문 문제 텍스트 대신 요약 개념만 제공합니다).*\n\n## 기본 원리\n- 해당 주제의 **핵심 공식/정의**, 적용 조건, 흔한 실수 포인트를 정리합니다.\n- 예: 연쇄법칙: `d/dx f(g(x)) = f'(g(x))·g'(x)`\n\n## 풀이 아이디어(자가 작성)\n- 문제의 구조를 **조건 → 전개 → 결론** 순으로 분해합니다.\n- 계산/그래프/논증 등 **필수 스킬**을 명시합니다.\n\n## 학습 팁\n- 틀린 경우, **개념 노트**에 정의/예시/반례를 추가 기록하세요.\n- 비슷한 유형: 태그/주제 기반으로 하단 **유사 문제**에서 탐색하세요.",
+    "search_text": "2023-math-common-01 suneung 공통 수학(공통) 1 ## 개요(요약)\n연쇄법칙/조건부확률/접선 등 **핵심 개념**을 점검하는 유형의 문항입니다. *(원문 문제 텍스트 대신 요약 개념만 제공합니다).*\n\n## 기본 원리\n- 해당 주제의 **핵심 공식/정의**, 적용 조건, 흔한 실수 포인트를 정리합니다.\n- 예: 연쇄법칙: `d/dx f(g(x)) = f'(g(x))·g'(x)`\n\n## 풀이 아이디어(자가 작성)\n- 문제의 구조를 **조건 → 전개 → 결론** 순으로 분해합니다.\n- 계산/그래프/논증 등 **필수 스킬**을 명시합니다.\n\n## 학습 팁\n- 틀린 경우, **개념 노트**에 정의/예시/반례를 추가 기록하세요.\n- 비슷한 유형: 태그/주제 기반으로 하단 **유사 문제**에서 탐색하세요. 미분 계산능력 그래프 해석 연쇄법칙 도함수",
+    "source_markdown": "_skeleton\\csat-math-portal\\content\\slices\\2023-suneung-math-common-q01.md",
+    "source_markdown_url": "file:///C:/vibe-coding/SAT_search/_skeleton/csat-math-portal/content/slices/2023-suneung-math-common-q01.md",
+    "official_pdf_fallback": true
+  }
+]
